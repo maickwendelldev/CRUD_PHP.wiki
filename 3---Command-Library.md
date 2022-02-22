@@ -39,14 +39,22 @@ You can use in do fifth= true, false or 1, 0.
 `<?php $DBconnect->getInAll("table", "field", ">","value", true); ?>`
 
 ## getBet
+`<?php $DBconnect->getBet("table", "fieldcompare", "field", "value"); ?>`
 ## getMax
+`<?php $DBconnect->getMax("table", "fieldcompare", "field", "value"); ?>`
 ## getMin
+`<?php $DBconnect->getMin("table", "fieldcompare", "field", "value"); ?>`
 ## getCount
+`<?php $DBconnect->getCount("table", "fieldcompare", "field", "value"); ?>`
 ## getSum
+`<?php $DBconnect->getSum("table", "fieldcompare", "field", "value"); ?>`
 ## getAvg
+`<?php $DBconnect->getAvg("table", "fieldcompare", "field", "value"); ?>`
 ## getLike
+`<?php $DBconnect->getLike("table", "field", "valuelike", true, true); ?>`
 ## add
+`<?php $DBconnect->add($dataObjorArray, "table"); ?>`
 ## edit
+`<?php $DBconnect->edit($dataObjorArray, "field", "table"); ?>`
 ## del
-
-
+`<?php $DBconnect->del("table", "field", "value"); ?>`
