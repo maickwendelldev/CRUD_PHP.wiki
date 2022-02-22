@@ -6,42 +6,23 @@
 `$DBconnect->getIn("table", "id" ,"3", false);`
 ### getInAll => Get all data from field where value (operation).
 `$DBconnect->getInAll("table", "id", ">" ,"3", true);`
-
-//PEgar entre valores
-`var_dump($conectar->getBet("tbl_categories", "id_category", "5" ,"8", true));`
-
-//PEgar valor Maximo
-`var_dump($conectar->getMax("tbl_categories", "id_category", "status", "1"));`
-
-//PEgar valor Minimo
-`var_dump($conectar->getMin("tbl_categories", "id_category", "status", "1"));`
-
-//PEgar valor Contagem
-var_dump($conectar->getCount("tbl_categories", "id_category", "status", "1"));
-echo "<br/><br/>";
-//PEgar valor Soma
-var_dump($conectar->getSum("tbl_categories", "id_category", "status", "1"));
-echo "<br/><br/>";
-//PEgar a Media
-var_dump($conectar->getAvg("tbl_categories", "id_category", "status", "1"));
-echo "<br/><br/>";
-//PEgar a o que tiver com 
-var_dump($conectar->getLike("tbl_categories", "descricao", "es", "true", 0));
-echo "<br/><br/>";
-//Envia dados
-$dadosarray = array(
-    "descricao" => "Descricao",
-    "valor" => "10.60",
-    "status" => "1"
-);
-$conectar->add($dadosarray , "tbl_categories");
-//Edita dados
-$dadosed = array(
-    "id_category" => "2",
-    "descricao" => "Editado",
-    "valor" => "10.00",
-    "status" => "0"
-);
-$conectar->edit($dadosed , "id_category", "tbl_categories");
-//Del dados
-$conectar->del("tbl_categories", "id_category", 4);
+### getBet => Takes a value between the two.
+`$DBconnect->getBet("table", "id", "5" ,"8", true);`
+### getMax => Get the maximum value with a condition.
+`$DBconnect->getMax("table", "age", "status", "1");`
+### getMin => Get the Minimum value with a condition.
+`$DBconnect->getMin("table", "age", "status", "1");`
+### getCount => Count how many you have with one condition.
+`$DBconnect->getCount("table", "id", "status", "1"));`
+### getSum => Take the sum with one condition.
+`$DBconnect->getSum("table", "id", "status", "1");`
+### getAvg => Get the average value with a condition.
+`$DBconnect->getAvg("table", "id", "status", "1");`
+### getLike => Performs a search for the data that.
+`$DBconnect->getLike("table", "namefield", "Maick", "true", 0);`
+### add => Add to database.
+`$DBconnect->add( $objorarr , "table");`
+### edit => Edit in the database.
+`$DBconnect->edit($objorarr , "id", "table");`
+### del => Delete in database.
+`$DBconnect->del("table", "id", 4);`
